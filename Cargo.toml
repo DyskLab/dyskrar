@@ -1,0 +1,16 @@
+[package]
+name = "dyskrar"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+bzip2 = "0.6.1"
+eframe = "0.38.1"
+flate2 = "1.1.11"
+rfd = "0.18.0"
+sevenz-rust2 = "0.28.0"
+tar = "0.4.47"
+unrar = "0.5.8"
+xz2 = "0.1.7"
+zip = { version = "9.10.0", default-features = false, features = ["deflate"] }
